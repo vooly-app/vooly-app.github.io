@@ -1,0 +1,20 @@
+{
+  "versions": [
+    {
+      "date": "2026-12-01",
+      "summary": [
+        "From version 1.7.1, Vooly sends anonymous usage statistics to TelemetryDeck, an analytics service in the EU: which screens are opened, for how long, and a few details about the device. Never your health data.",
+        "The statistics are on by default and can be turned off in Settings. Each session gets a new random ID, so nothing can identify you.",
+        "Mood and discharge were added to what you can log, and this history page was added."
+      ],
+      "commit": null
+    },
+    {
+      "date": "2026-11-08",
+      "summary": [
+        "The first published policy: Vooly collected no data, and everything you logged stayed on your device."
+      ],
+      "commit": "1d273d463b130f9cbad27151da0a036a53a4d7df"
+    }
+  ]
+}

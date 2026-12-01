@@ -11,3 +11,6 @@ ul { padding-left: 22px; }
 .muted { color: var(--muted); font-size: 15px; }
 a { color: var(--accent); }
 nav { display: flex; gap: 20px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 15px; }
+ins { background: #dcf5e3; text-decoration: none; }
+del { background: #fde2e7; color: var(--muted); }
+.change { border-left: 3px solid var(--line); padding-left: 12px; margin: 0 0 12px; }
