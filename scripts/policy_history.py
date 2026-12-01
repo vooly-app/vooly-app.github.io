@@ -435,6 +435,10 @@ def move_effective(root, versions, new_iso):
     if len(versions) > 1 and new_iso <= versions[1]["date"]:
         raise Failure(f"{new_iso} is not after the previous version ({versions[1]['date']})")
     old_iso = newest["date"]
+    old_path = root / "privacy" / f"{old_iso}.html"
+    new_path = root / "privacy" / f"{new_iso}.html"
+    if new_iso != old_iso and new_path.exists():
+        raise Failure(f"privacy/{new_iso}.html already exists")
     index = root / "privacy" / "index.html"
     text = index.read_text(encoding="utf-8")
     if len(effective_dates(text)) != 1:
@@ -442,10 +446,6 @@ def move_effective(root, versions, new_iso):
     text = EFFECTIVE_RE.sub("Effective " + human_date(new_iso), text, count=1)
     index.write_text(text, encoding="utf-8")
     if new_iso != old_iso:
-        old_path = root / "privacy" / f"{old_iso}.html"
-        new_path = root / "privacy" / f"{new_iso}.html"
-        if new_path.exists():
-            raise Failure(f"privacy/{new_iso}.html already exists")
         if old_path.exists():
             old_rel, new_rel = f"privacy/{old_iso}.html", f"privacy/{new_iso}.html"
             if is_checkout(root) and is_tracked(root, old_rel):
