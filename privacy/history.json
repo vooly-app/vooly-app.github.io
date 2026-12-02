@@ -1,7 +1,7 @@
 {
   "versions": [
     {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "summary": [
         "From version 1.7.1, Vooly sends usage statistics to TelemetryDeck, an analytics service in the EU: which screens are opened, for how long, and a few details about the device. Never your health data.",
         "The statistics are on by default and can be turned off in Settings. They carry a scrambled ID for the installation that is not linked to your name, email address or Apple Account.",
