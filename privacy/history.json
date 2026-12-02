@@ -1,13 +1,21 @@
 {
   "versions": [
     {
+      "date": "2026-12-03",
+      "summary": [
+        "The policy now names the legal basis for the usage statistics: our legitimate interest in improving Vooly (Article 6(1)(f) GDPR).",
+        "It says how to object: turn the statistics off in Settings, or write to us. Nothing Vooly sends has changed."
+      ],
+      "commit": null
+    },
+    {
       "date": "2026-12-02",
       "summary": [
         "From version 1.7.1, Vooly sends usage statistics to TelemetryDeck, an analytics service in the EU: which screens are opened, for how long, and a few details about the device. Never your health data.",
         "The statistics are on by default and can be turned off in Settings. They carry a scrambled ID for the installation that is not linked to your name, email address or Apple Account.",
         "Mood and discharge were added to what you can log, and this history page was added."
       ],
-      "commit": null
+      "commit": "26b47834b45be7cc0b14d438e1e99f210dbc33b2"
     },
     {
       "date": "2026-11-08",
