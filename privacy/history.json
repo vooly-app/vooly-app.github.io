@@ -1,6 +1,14 @@
 {
   "versions": [
     {
+      "date": "2026-12-04",
+      "summary": [
+        "From version 1.7.6, Vooly sends one more short note: when it asks your device to show Apple's App Store rating prompt. It never says why, and we don't learn whether the prompt appeared or what you answered.",
+        "Nothing else Vooly sends has changed."
+      ],
+      "commit": null
+    },
+    {
       "date": "2026-12-03",
       "summary": [
         "The policy now names the legal basis for the usage statistics: our legitimate interest in improving Vooly (Article 6(1)(f) GDPR).",
