@@ -1,6 +1,15 @@
 {
   "versions": [
     {
+      "date": "2026-12-29",
+      "summary": [
+        "From version 1.8, Vooly reports crashes and freezes: what happened, the place in Vooly's code or the open screen, and the app's version. Never anything you log.",
+        "The reports go to TelemetryDeck. Those of a crash, or of a freeze that ended with Vooly being closed, also go to our own server in Germany, without any ID, and from there to our team's private Telegram group.",
+        "They follow the same switch as the usage statistics: turning it off in Settings stops both."
+      ],
+      "commit": null
+    },
+    {
       "date": "2026-12-04",
       "summary": [
         "From version 1.7.6, Vooly sends one more short note: when it asks your device to show Apple's App Store rating prompt. It never says why, and we don't learn whether the prompt appeared or what you answered.",
