@@ -3,9 +3,9 @@
     {
       "date": "2026-12-29",
       "summary": [
-        "From version 1.8, Vooly reports crashes and freezes: what happened, the place in Vooly's code or the open screen, and the app's version. Never anything you log.",
-        "The reports go to TelemetryDeck. Those of a crash, or of a freeze that ended with Vooly being closed, also go to our own server in Germany, without any ID, and from there to our team through a messaging service.",
-        "They follow the same switch as the usage statistics: turning it off in Settings stops both."
+        "From version 1.8, Vooly reports crashes and freezes to TelemetryDeck and, without any ID, those that closed Vooly to our own server in Germany, which passes them to our team through a messaging service. Never anything you log.",
+        "They follow the same switch as the usage statistics: turning it off in Settings stops both.",
+        "From version 1.8, you can write to our team in a support chat. We answer in Telegram, so your messages and photos pass through it. You can delete the conversation at any time, and we delete it one year after its last message."
       ],
       "commit": null
     },
