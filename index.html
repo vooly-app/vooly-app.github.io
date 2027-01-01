@@ -3,22 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vooly</title>
-<meta name="description" content="Vooly is a simple period and cycle tracker for iPhone and iPad.">
-<link rel="stylesheet" href="style.css">
+<title>Vooly: a simple period tracker for iPhone and iPad</title>
+<meta name="description" content="Log a day in a few taps, see when your next period is expected, and keep it all on your own device. Free, with no ads and no account.">
+<link rel="canonical" href="https://vooly-app.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vooly-app.github.io/">
+<meta property="og:title" content="Vooly: a simple period tracker">
+<meta property="og:description" content="Log a day in a few taps, see when your next period is expected, and keep it all on your own device.">
+<meta property="og:image" content="https://vooly-app.github.io/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon-64.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
 </head>
 <body>
-<main>
-<header>
-<h1>Vooly</h1>
-<p class="muted">A simple period and cycle tracker for iPhone and iPad.</p>
+<div class="wrap">
+<header class="top">
+<a class="logo" href="./"><img src="assets/raspberry-small.webp" alt="" width="40" height="40">Vooly</a>
+<nav aria-label="Main"><a href="support/index.html">Help</a><a href="privacy/index.html">Privacy</a></nav>
 </header>
-<p>Log your period, discharge, symptoms, mood and intimacy in a few taps. See your cycle day and an estimate of your next period, in the app and as a widget.</p>
-<p>Everything you log stays on your device, and Vooly never sends it anywhere. There is no account and no sign-in. From version 1.7.1, usage statistics help us improve the app; you can turn them off in Settings.</p>
-<nav>
-<a href="support/index.html">Support</a>
-<a href="privacy/index.html">Privacy Policy</a>
-</nav>
+</div>
+
+<main>
+<section class="wrap pair hero">
+<div class="hero-text">
+<h1>Know where you are in your cycle.</h1>
+<p class="lead">Vooly is a simple period tracker. Log a day in a few taps, see when your next period is expected, and keep it all on your own device.</p>
+<a class="button" href="https://apps.apple.com/app/id6827768247">Get Vooly on the App Store</a>
+<p class="small">Free, with no ads and no account. For iPhone and iPad.</p>
+</div>
+<div class="phone"><img src="assets/home-screen.webp" width="804" height="1493" alt="Vooly’s first screen: day 16 of the cycle, with the calendar under it"></div>
+</section>
+
+<div class="answers">
+<div class="wrap">
+<section class="pair">
+<div class="words">
+<h2>What day of my cycle is it?</h2>
+<p>It’s the first thing you see when you open Vooly.</p>
+<p>Tap it for the four phases of the cycle, and what people often notice in each one.</p>
+</div>
+<img class="ring" src="assets/cycle-ring.webp" width="806" height="800" loading="lazy" alt="Vooly’s cycle ring: day 14 of the cycle, in the ovulation phase">
+</section>
+
+<section class="pair">
+<div class="words">
+<h2>When is my next period?</h2>
+<p>Once you’ve logged two periods, Vooly estimates the next one from your own cycles. If it’s late, it tells you by how many days.</p>
+<p>The widget keeps the answer on your Home Screen, along with the day your last period started. Handy when a doctor asks.</p>
+</div>
+<div class="tile">
+<div class="widget" role="img" aria-label="The Vooly widget: day 26, period expected in 3 days, started Nov 11">
+<div class="widget-day">Day 26</div>
+<div>Period expected in <strong>3</strong> days</div>
+<div class="widget-start">Started Nov 11</div>
+</div>
+</div>
+</section>
+
+<section class="pair">
+<div class="words">
+<h2>Was it like this last month?</h2>
+<p>Tap what you notice: flow, symptoms, mood and more. The days keep their marks, so you can look back and see what repeats.</p>
+<p>Go on, try it.</p>
+</div>
+<form class="tile try">
+<div class="day" aria-hidden="true"><strong>Today</strong><div class="line"><span>Cramps</span><span>Fatigue</span><span>Bloating</span><span>Headache</span><span>Back pain</span><span>Cravings</span><span>Acne</span><span>Insomnia</span><em>Nothing logged</em></div></div>
+<fieldset class="chips"><legend>Symptoms</legend>
+<label><input type="checkbox" checked>Cramps</label>
+<label><input type="checkbox" checked>Fatigue</label>
+<label><input type="checkbox">Bloating</label>
+<label><input type="checkbox">Headache</label>
+<label><input type="checkbox">Back pain</label>
+<label><input type="checkbox">Cravings</label>
+<label><input type="checkbox">Acne</label>
+<label><input type="checkbox">Insomnia</label>
+</fieldset>
+</form>
+</section>
+</div>
+</div>
+
+<section class="privacy">
+<div class="wrap">
+<h2>What you log stays on your device. We never see it.</h2>
+<div class="thirds">
+<div><h3>What we don’t have</h3><p>Your periods, symptoms or moods. There is no account, so there is no profile of you either.</p></div>
+<div><h3>What we do collect</h3><p>Usage statistics, like which screens are opened, and from version 1.8 crash reports. They never include what you log.</p></div>
+<div><h3>How to stop it</h3><p>Turn it off in Settings. To delete everything you logged, delete the app.</p></div>
+</div>
+<a href="privacy/index.html">Read the privacy policy</a>
+</div>
+</section>
+
+<div class="wrap">
+<section class="limits">
+<h2>What Vooly can’t do</h2>
+<div class="thirds">
+<div><h3>It can’t be sure</h3><p>Forecasts are averages of your own cycles. If yours are irregular, they can be off.</p></div>
+<div><h3>It can’t protect you from pregnancy</h3><p>Vooly is not birth control. Please don’t use it as one.</p></div>
+<div><h3>It can’t tell you what’s wrong</h3><p>Vooly is not a medical app. If something worries you, talk to a doctor.</p></div>
+</div>
+</section>
+
+<section class="questions">
+<h2>Questions</h2>
+<details open><summary>My cycles are irregular. Can I still use Vooly?</summary><p>Yes. Log what actually happens: the calendar keeps the full history, and Vooly shows how many days late a period is. The forecast is an average, so it can be off.</p></details>
+<details><summary>What does it cost?</summary><p>Vooly is free and has no ads.</p></details>
+<details><summary>Is my data backed up?</summary><p>Your logs are part of your device’s own iCloud or computer backup. Restore the backup on a new device and they come along.</p></details>
+<details><summary>Is there an Android version?</summary><p>No. Vooly is for iPhone and iPad.</p></details>
+<details><summary>Can I write to a person?</summary><p>Yes, to <a href="mailto:vooly.app@gmail.com">vooly.app@gmail.com</a>. We read every message.</p></details>
+</section>
+
+<section class="start">
+<img src="assets/raspberry.webp" alt="" width="260" height="260" loading="lazy">
+<h2>Start with today.</h2>
+<a class="button" href="https://apps.apple.com/app/id6827768247">Get Vooly on the App Store</a>
+</section>
+</div>
 </main>
+
+<footer class="wrap"><div class="foot"><a href="support/index.html">Help</a><a href="privacy/index.html">Privacy Policy</a><a href="mailto:vooly.app@gmail.com">vooly.app@gmail.com</a></div></footer>
+
 </body>
 </html>
